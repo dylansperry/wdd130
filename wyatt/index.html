@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Board Game Hub</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            color: #222222;
+            background-color: #eaf7fc;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 8%;
+            background-color: #610f7f;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: white;
+            font-family: Georgia, serif;
+            font-size: 1.3rem;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .logo img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+            image-rendering: pixelated;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #8ed8ff;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 45px 25px;
+        }
+
+        .top-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            align-items: stretch;
+        }
+
+        .description,
+        .game-display {
+            padding: 30px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #0002;
+        }
+
+        h1,
+        h2 {
+            margin-top: 0;
+            color: #610f7f;
+            font-family: Georgia, serif;
+        }
+
+        h1 {
+            font-size: 2.4rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+        }
+
+        .description p {
+            line-height: 1.7;
+        }
+
+        .game-display table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .game-display th {
+            color: white;
+            background-color: #610f7f;
+        }
+
+        .game-display th,
+        .game-display td {
+            padding: 12px;
+            border: 1px solid #cccccc;
+            text-align: left;
+        }
+
+        .game-display tr:nth-child(even) {
+            background-color: #eaf7fc;
+        }
+
+        .example-section {
+            margin-top: 35px;
+        }
+
+        .example-card {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 35px;
+            padding: 30px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #0002;
+        }
+
+        .example-card img {
+            width: 100%;
+            max-height: 420px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .example-card h2 {
+            color: #1d70a2;
+        }
+
+        .example-card p {
+            line-height: 1.7;
+        }
+
+        .game-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        .game-info div {
+            padding: 12px;
+            background-color: #eaf7fc;
+            border-left: 5px solid #2892d7;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 18px;
+            color: white;
+            background-color: #2892d7;
+            border-radius: 5px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .button:hover {
+            background-color: #610f7f;
+        }
+
+        footer {
+            margin-top: 35px;
+            padding: 25px;
+            color: white;
+            background-color: #610f7f;
+            text-align: center;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .social-links a:hover {
+            color: #8ed8ff;
+        }
+
+        @media screen and (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .top-row,
+            .example-card {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="index.html">
+            <img src="images/logo.png" alt="Board Game Hub logo">
+            <span>BOARD GAME HUB</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="coop.html">Co-op Games</a>
+            <a href="competitive.html">Competitive Games</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="top-row">
+            <div class="description">
+                <h1>Find Your Next Favorite Board Game</h1>
+
+                <p>
+                    Looking for a game to play with friends but unsure what to choose?
+                    Board Game Hub helps you understand what to expect before buying
+                    or playing a board game.
+                </p>
+
+                <p>
+                    Browse cooperative games to play as a team or competitive games
+                    where everyone plays against each other.
+                </p>
+            </div>
+
+            <div class="game-display">
+                <h2>Games on Display</h2>
+
+                <table>
+                    <tr>
+                        <th>Co-op Games</th>
+                        <th>Competitive Games</th>
+                    </tr>
+
+                    <tr>
+                        <td>Betrayal at House on the Hill</td>
+                        <td>Ticket to Ride</td>
+                    </tr>
+
+                    <tr>
+                        <td>Pandemic</td>
+                        <td>Heat: Pedal to the Metal</td>
+                    </tr>
+
+                    <tr>
+                        <td>Slay the Spire</td>
+                        <td>Catan</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <section class="example-section">
+            <div class="example-card">
+                <img src="images/pandemic.jpg" alt="Pandemic board game">
+
+                <div>
+                    <h2>Example Game: Pandemic</h2>
+
+                    <p>
+                        Pandemic is a cooperative game where players work together
+                        to fight four dangerous diseases. Your team must prevent
+                        outbreaks, slow the spread of disease, and discover cures
+                        before time runs out.
+                    </p>
+
+                    <div class="game-info">
+                        <div><strong>Players:</strong> 2-4</div>
+                        <div><strong>Playtime:</strong> 45 minutes</div>
+                        <div><strong>Age:</strong> 8+</div>
+                        <div><strong>Complexity:</strong> 2.5/5</div>
+                    </div>
+
+                    <a class="button" href="coop.html">See Co-op Games</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Board Game Hub | James Wyatt</p>
+
+        <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">YouTube</a>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Co-op Games | Board Game Hub</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            color: #222;
+            background: #eaf7fc;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 8%;
+            background: #610f7f;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: white;
+            font-family: Georgia, serif;
+            font-size: 1.3rem;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .logo img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+            image-rendering: pixelated;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #8ed8ff;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 45px 25px;
+        }
+
+        .description {
+            margin-bottom: 35px;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #0002;
+        }
+
+        h1,
+        h2,
+        h3 {
+            color: #610f7f;
+            font-family: Georgia, serif;
+        }
+
+        h1 {
+            margin-top: 0;
+            font-size: 2.4rem;
+        }
+
+        .description p,
+        .card-content p {
+            line-height: 1.7;
+        }
+
+        .game-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .game-card {
+            overflow: hidden;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #0002;
+        }
+
+        .game-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 25px;
+        }
+
+        .card-content h3 {
+            margin-top: 0;
+            color: #1d70a2;
+            font-size: 1.3rem;
+        }
+
+        footer {
+            margin-top: 35px;
+            padding: 25px;
+            color: white;
+            background: #610f7f;
+            text-align: center;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        @media screen and (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .game-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="index.html">
+            <img src="images/logo.png" alt="Board Game Hub logo">
+            <span>BOARD GAME HUB</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="coop.html">Co-op Games</a>
+            <a href="competitive.html">Competitive Games</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="description">
+            <h1>Co-op Games</h1>
+
+            <p>
+                Cooperative games let everyone work together toward the same goal.
+                These games are great for groups that want to solve problems, plan
+                strategies, and win as a team.
+            </p>
+        </section>
+
+        <section class="game-grid">
+            <article class="game-card">
+                <img src="images/betrayal.jpg"
+                     alt="Betrayal at House on the Hill board game">
+
+                <div class="card-content">
+                    <h3>Betrayal at House on the Hill</h3>
+
+                    <p>
+                        Explore a haunted house, collect items, and uncover a
+                        mysterious story. Eventually, one player may betray the
+                        others and begin a new scenario.
+                    </p>
+
+                    <p>
+                        <strong>Players:</strong> 3-6<br>
+                        <strong>Playtime:</strong> About 1 hour<br>
+                        <strong>Age:</strong> 12+<br>
+                        <strong>Complexity:</strong> 2.5/5
+                    </p>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <img src="images/pandemic.jpg"
+                     alt="Pandemic board game">
+
+                <div class="card-content">
+                    <h3>Pandemic</h3>
+
+                    <p>
+                        Work together to stop four dangerous diseases from
+                        spreading around the world. Players must find cures and
+                        prevent outbreaks before time runs out.
+                    </p>
+
+                    <p>
+                        <strong>Players:</strong> 2-4<br>
+                        <strong>Playtime:</strong> 45 minutes<br>
+                        <strong>Age:</strong> 8+<br>
+                        <strong>Complexity:</strong> 2.5/5
+                    </p>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <img src="images/slay-the-spire.jpg"
+                     alt="Slay the Spire board game">
+
+                <div class="card-content">
+                    <h3>Slay the Spire</h3>
+
+                    <p>
+                        Climb the Spire by fighting enemies, collecting cards,
+                        and finding powerful relics. Players work together while
+                        building unique decks.
+                    </p>
+
+                    <p>
+                        <strong>Players:</strong> 1-4<br>
+                        <strong>Playtime:</strong> 30-150 minutes<br>
+                        <strong>Age:</strong> 12+<br>
+                        <strong>Complexity:</strong> 3/5
+                    </p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Board Game Hub | James Wyatt</p>
+
+        <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">YouTube</a>
+        </div>
+    </footer>
+</body>
+</html>
